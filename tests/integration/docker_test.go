@@ -26,7 +26,7 @@ import (
 
 // Pin the distroless multi-platform image from the official Silo release.
 // https://github.com/pgsty/silo/releases
-const defaultS3TestImage = "docker.io/pgsty/silo:RELEASE.2026-12-16T00-00-00Z-distroless@sha256:48f08ae4e9e666cd609b71261c87d339b7f7b05ca9678296f5e19f954cc03cbb"
+const defaultS3TestImage = "docker.io/pgsty/silo:RELEASE.2026-12-26T00-00-00Z-distroless@sha256:f776d5f69aa1aac18668845bbf4c507f4b421c0cfcd9ccbe614d182a5e33ac4a"
 
 // TestDevelopmentCompose checks interpolation without starting services or using
 // any settings from the developer's environment or project .env.
