@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.3
 	github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager v0.6.10
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3
-	github.com/aws/smithy-go v1.32.1
+	github.com/aws/smithy-go v1.33.0
 	github.com/robfig/cron/v3 v3.0.1
 )
 
